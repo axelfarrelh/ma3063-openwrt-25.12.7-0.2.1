@@ -1,6 +1,6 @@
-# OpenWrt 25.12.7 untuk Ruijie RG-MA3063 (FIT `config@mp02.1`)
+# OpenWrt 25.12.5 untuk Ruijie RG-MA3063 (FIT `config@mp02.1`)
 
-Port tidak resmi OpenWrt 25.12.7 untuk router **Ruijie RG-MA3063** (AX3000, umumnya versi China Mobile). Device ditambahkan ke target upstream `qualcommax/ipq50xx` (kernel 6.12). SoC IPQ5018 sudah didukung resmi sejak 25.12, jadi isi port ini hanya definisi board MA3063, dengan basis CMCC PZ-L8 yang hardware-nya hampir sama.
+Port tidak resmi OpenWrt 25.12.5 untuk router **Ruijie RG-MA3063** (AX3000, umumnya versi China Mobile). Device ditambahkan ke target upstream `qualcommax/ipq50xx` (kernel 6.12). SoC IPQ5018 sudah didukung resmi sejak 25.12, jadi isi port ini hanya definisi board MA3063, dengan basis CMCC PZ-L8 yang hardware-nya hampir sama.
 
 > [!IMPORTANT]
 > **Repo ini khusus untuk unit yang U-Boot-nya mencari FIT config `config@mp02.1`.**
