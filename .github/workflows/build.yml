@@ -1,11 +1,11 @@
-name: Build OpenWrt 25.12.5 - Ruijie RG-MA3063
+name: Build OpenWrt 25.12.7 - Ruijie RG-MA3063
 
 on:
   workflow_dispatch:
     inputs:
       openwrt_tag:
         description: "Tag OpenWrt"
-        default: "v25.12.5"
+        default: "v25.12.7"
         required: true
       fw_memory_mode:
         description: "Mode memori firmware ath11k (1 = hemat, 2 = paling hemat untuk RAM 256 MB)"
@@ -50,7 +50,7 @@ jobs:
       - name: Terapkan patch MA3063
         working-directory: openwrt
         run: |
-          git -c user.name=ci -c user.email=ci@localhost am ../patches/*.patch
+          git -c user.name=ci -c user.email=ci@localhost am --3way ../patches/*.patch
 
       - name: Atur mode memori firmware WiFi
         working-directory: openwrt
